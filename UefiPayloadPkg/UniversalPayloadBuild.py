@@ -347,6 +347,12 @@ def InitArgumentParser(LoadDefault):
         args = parser.parse_args()
     return args
 
+def PrintB():
+    print("B")
+
+def PrintA():
+    print("A")
+
 def UniversalPayloadFullBuild(args):
     MultiFvList = []
     UniversalPayloadBinary = args.PreBuildUplBinary
